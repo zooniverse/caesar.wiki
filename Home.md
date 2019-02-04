@@ -10,7 +10,7 @@ This is the wiki for [Caesar](https://github.com/zooniverse/caesar), a backend a
 
 ## Concepts
 
-Caesar separates the process of responding to classifications into three distinct phases: [feature extraction](Extractors), combining classifications ([reduction](Reducers) ), and (rule)[SubjectRulesUserRules] application.
+Caesar separates the process of responding to classifications into three distinct phases: [feature extraction](Extractors), combining classifications ( [reduction](Reducers) ), and (rule)[SubjectRulesUserRules] application.
 
 ##Technologies
 
