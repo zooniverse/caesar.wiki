@@ -11,7 +11,7 @@ Reducers combine multiple extracts together into a single set of values. This is
 * Summary Stats Reducer
 * Unique Count Reducer
 * External Reducers
-** Coleman's Aggregation-for-Caesar reducers
+  * Coleman's Aggregation-for-Caesar reducers
 
 ## Reducer Configuration
 
