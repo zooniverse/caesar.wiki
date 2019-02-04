@@ -2,7 +2,7 @@ This example is to clarify the difference between how default reduction and runn
 
 ## Default Reduction
 
-| Extract ID | Extract Value | Extracts received by reducer | Reducer Store value | Operation | Reduction Output Value | Reduction Store Value | Items in Extract/Reduction Association |
+| Extract ID | Extract Value | Extracts received by reducer | Reducer Store value | Operation | Reduction Output Value | Reduction Store Value | Items in Association |
 |------------|---------------|------------------------------|---------------------|-----------|------------------------|--------------------------|----------------------------------------|
 | 1 | 5 | 1 | nil | 5/1 = 5 | 5 | nil | 0 |
 
