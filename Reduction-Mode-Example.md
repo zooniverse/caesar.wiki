@@ -5,7 +5,7 @@ The same extracts are processed by each reducer in the same order and we illustr
 ## Default Reduction
 
 | Extract ID | Extract Value | Extracts to reducer | Store Value In | Calculation | Store Value | Items in Association |
-|------------|---------------|------------------------------|---------------------|-----------|------------------------|--------------------------|----------------------------------------|
+|------------|---------------|---------------------|----------------|-------------|-------------|----------------------|
 | 1 | 5 | 1 | nil | **5**/1 | nil | 0 |
 | 2 | 3 | 1, 2 | nil | (**5**+**3**)/2 | nil | 0 |
 | 2 | 3 | 1, 2 | nil | (**5**+**3**)/2 | nil | 0 |
