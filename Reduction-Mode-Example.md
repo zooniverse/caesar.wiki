@@ -13,6 +13,14 @@ sajdkflasdjlkfj
 
 asdjklfajsdklf
 
+dsjfkadsjfklads
+sdkjfasdjlkf
+
+sdajkllfasdjklf
+sadkjfasdl
+
+afdsjkl
+
 ## Default Reduction
 
 | Extract ID | Extract Value | Extracts received by reducer | Reducer Store value | Operation | Reduction Output Value | Reduction Store Value | Items in Association |
