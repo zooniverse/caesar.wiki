@@ -3,6 +3,15 @@ This example is to clarify the difference between how default reduction and runn
 The same extracts are processed by each reducer in the same order and we illustrate the changing values in the system as they arrive.
 
 I need more words here to push the table further down the page.
+djfkalsdkfas
+dfjkslfjasdkl
+
+fsdakjfljaksldf
+
+sajdkflasdjlkfj
+
+
+asdjklfajsdklf
 
 ## Default Reduction
 
