@@ -2,30 +2,12 @@ This example is to clarify the difference between how default reduction and runn
 
 The same extracts are processed by each reducer in the same order and we illustrate the changing values in the system as they arrive.
 
-I need more words here to push the table further down the page.
-djfkalsdkfas
-dfjkslfjasdkl
-
-fsdakjfljaksldf
-
-sajdkflasdjlkfj
-
-
-asdjklfajsdklf
-
-dsjfkadsjfklads
-sdkjfasdjlkf
-
-sdajkllfasdjklf
-sadkjfasdl
-
-afdsjkl
-
 ## Default Reduction
 
 | Extract ID | Extract Value | Extracts received by reducer | Reducer Store value | Operation | Reduction Output Value | Reduction Store Value | Items in Association |
 |------------|---------------|------------------------------|---------------------|-----------|------------------------|--------------------------|----------------------------------------|
 | 1 | 5 | 1 | nil | 5/1 = 5 | 5 | nil | 0 |
+| 2 | 3 | 1, 2 | nil | (5+3)/2 | 4 | nil | 0 |
 
 
 ## Running Reduction
