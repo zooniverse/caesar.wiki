@@ -20,3 +20,9 @@ The same extracts are processed by each reducer in the same order and we illustr
 | 2 | 3 | 2 | 1 | ((5*1)+3)/(1+1) | 4 | 2 | 2 |
 | 2 | 3 | nil | N/A | N/A | N/A | 2 | 2 |
 | 3 | 4 | 3 | 2 | ((4*2)+4)/(2+1) | 4 | 3 | 3 |
+
+## Points of Note
+
+Note that in default reduction mode, re-reduction is always triggered, regardless of whether an extract is being processed twice. Also notice that each computation in default reduction consumes all of the extracts. We calculate an average by summing together the values of all of the extracts and then dividing by the number of extracts.
+
+In running reduction, on the other hand, the store keeps a running count of how many items the reducer has seen. This store, with the previous value of the reduction, can be used to compute the new average using only the new value by using the formula ((old average * previous count) + new value)/(old count + 1) and the store can be updated by saving the value (old count + 1).
