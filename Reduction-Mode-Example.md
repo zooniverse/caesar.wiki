@@ -17,9 +17,9 @@ The same extracts are processed by each reducer in the same order and we illustr
 | Extract ID | Extract Value | Extracts to reducer | Store Value In | Operation | Result | Store Value | Items in Association |
 |------------|---------------|------------------------------|---------------------|-----------|------------------------|--------------------------|----------------------------------------|
 | 1 | 5 | 1 | nil | (0*0+**5**)/(0+1) | 5 | 1 | 1 |
-| 2 | 3 | 2 | 1 | ((5*1)+**3**)/(1+1) | 4 | 2 | 2 |
+| 2 | 3 | 2 | 1 | (5*1+**3**)/(1+1) | 4 | 2 | 2 |
 | 2 | 3 | nil | N/A | N/A | N/A | 2 | 2 |
-| 3 | 4 | 3 | 2 | ((4*2)+**4**)/(2+1) | 4 | 3 | 3 |
+| 3 | 4 | 3 | 2 | (4*2+**4**)/(2+1) | 4 | 3 | 3 |
 
 ## Points of Note
 
