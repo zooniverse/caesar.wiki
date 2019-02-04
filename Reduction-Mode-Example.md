@@ -4,12 +4,12 @@ The same extracts are processed by each reducer in the same order and we illustr
 
 ## Default Reduction
 
-| Extract ID | Extract Value | Extracts to reducer | Store Value In | Calculation | Result | Store Value | Items in Association |
+| Extract ID | Extract Value | Extracts to reducer | Store Value In | Calculation | Store Value | Items in Association |
 |------------|---------------|------------------------------|---------------------|-----------|------------------------|--------------------------|----------------------------------------|
-| 1 | 5 | 1 | nil | **5**/1 | 5 | nil | 0 |
-| 2 | 3 | 1, 2 | nil | (**5**+**3**)/2 | 4 | nil | 0 |
-| 2 | 3 | 1, 2 | nil | (**5**+**3**)/2 | 4 | nil | 0 |
-| 3 | 4 | 1, 2, 3 | nil | (**5**+**3**+**4**)/3 | 4 | nil | 0 |
+| 1 | 5 | 1 | nil | **5**/1 | nil | 0 |
+| 2 | 3 | 1, 2 | nil | (**5**+**3**)/2 | nil | 0 |
+| 2 | 3 | 1, 2 | nil | (**5**+**3**)/2 | nil | 0 |
+| 3 | 4 | 1, 2, 3 | nil | (**5**+**3**+**4**)/3 | nil | 0 |
 
 
 ## Running Reduction
