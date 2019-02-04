@@ -15,4 +15,4 @@ Reducers combine multiple extracts together into a single set of values. This is
 
 ## Reducer Configuration
 
-This is a complex enough topic for its [own page](ReducerConfiguration) probably.
+This is a complex enough topic for its [own page](Reducer-Configuration) probably.
